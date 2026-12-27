@@ -1,0 +1,212 @@
+
+/* =================================
+   Large Desktop - 1200px+
+================================= */
+
+@media (min-width: 1200px) {
+
+    .outer {
+        max-width: 1100px;
+    }
+
+    .left-content-img {
+        min-height: 600px;
+    }
+
+}
+
+/* =================================
+   Laptop - 901px to 1199px
+================================= */
+
+@media (max-width: 1199px) {
+
+    .outer {
+        max-width: 950px;
+    }
+
+    .left-img {
+        gap: 25px;
+    }
+
+    .left-content-img {
+        min-height: 550px;
+    }
+
+    .right-content {
+        padding: 20px 10px;
+    }
+
+    .right-content h1 {
+        font-size: 27px;
+    }
+
+}
+
+/* =================================
+   Tablet - 601px to 900px
+================================= */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .outer {
+        max-width: 750px;
+        padding: 18px;
+    }
+
+    .left-img {
+        gap: 18px;
+    }
+
+    .left-content-img {
+        width: 45%;
+        min-height: 520px;
+    }
+
+    .right-content {
+        width: 55%;
+        padding: 10px;
+    }
+
+    .right-content h1 {
+        font-size: 24px;
+    }
+
+}
+
+/* =================================
+   Small Tablet - 481px to 600px
+================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .outer {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .left-img {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .left-content-img {
+        width: 100%;
+        height: 280px;
+        min-height: auto;
+    }
+
+    .right-content {
+        width: 100%;
+        padding: 10px 5px;
+    }
+
+    .right-content h1 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+
+}
+
+/* =================================
+   Mobile - 320px to 480px
+================================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .outer {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .left-img {
+        gap: 15px;
+    }
+
+    .left-content-img {
+        height: 220px;
+    }
+
+    .right-content {
+        padding: 8px 3px;
+    }
+
+    .right-content h1 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+
+    .right-content label {
+        font-size: 13px;
+    }
+
+    .right-content input:not([type="checkbox"]),
+    .right-content select {
+        height: 43px;
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .right-content button {
+        height: 45px;
+        font-size: 14px;
+    }
+
+    .right-content p {
+        font-size: 12px;
+    }
+
+    .terms label {
+        font-size: 12px;
+    }
+
+}
+
+/* =================================
+   Extra Small Mobile - Below 320px
+================================= */
+
+@media (max-width: 319px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .outer {
+        padding: 10px;
+    }
+
+    .left-content-img {
+        height: 180px;
+    }
+
+    .right-content h1 {
+        font-size: 19px;
+    }
+
+    .right-content input:not([type="checkbox"]),
+    .right-content select {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .right-content button {
+        height: 42px;
+        font-size: 13px;
+    }
+
+}

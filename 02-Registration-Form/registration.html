@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="./registration.css">
+    <link rel="stylesheet" href="./responsiv.css">
+
+    <title>Registration Form</title>
+</head>
+
+<body>
+
+    <section class="outer">
+
+        <div class="left-img">
+
+            <!-- Left Image -->
+            <div class="left-content-img">
+                <img src="https://plus.unsplash.com/premium_photo-1700830328843-d781e9d34ff5?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                    alt="Registration Image">
+            </div>
+
+            <!-- Right Registration Form -->
+            <div class="right-content">
+
+                <form action="" method="POST">
+
+                    <h1>Registration Form</h1>
+
+                    <!-- Full Name -->
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname"
+                        placeholder="Enter your full name" required>
+
+                    <!-- Email -->
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+
+                    <!-- Phone -->
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="Enter your phone number" required>
+
+                    <!-- Password -->
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password"
+                        placeholder="Enter your password" required>
+
+                    <!-- Confirm Password -->
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password"
+                        placeholder="Confirm your password" required>
+
+                    <!-- Gender -->
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <!-- Terms -->
+                    <div class="terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the Terms & Conditions</label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit">Create Account</button>
+
+                    <p>Already have an account? <a href="#">Login</a></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
