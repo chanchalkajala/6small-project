@@ -1,0 +1,199 @@
+
+/* =================================
+   Responsive CSS - All Devices
+================================= */
+
+/* Large Laptop - 1200px */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 0 35px;
+    }
+
+    .nav-item {
+        gap: 22px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+}
+
+
+/* Laptop - 992px */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .brand-name h1 {
+        font-size: 25px;
+    }
+
+    .nav-item {
+        gap: 16px;
+    }
+
+    .nav-item a {
+        font-size: 14px;
+    }
+
+    .hero-content {
+        min-height: 450px;
+        padding: 40px;
+    }
+
+    .hero-text {
+        width: 65%;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+}
+
+
+/* Tablet - 768px */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 65px;
+        padding: 0 20px;
+    }
+
+    .brand-name h1 {
+        font-size: 23px;
+    }
+
+    .nav-item {
+        gap: 12px;
+    }
+
+    .nav-item a {
+        font-size: 13px;
+    }
+
+    .nav-item button {
+        padding: 8px 16px;
+    }
+
+    .hero-content {
+        min-height: 400px;
+        padding: 35px;
+    }
+
+    .hero-text {
+        width: 75%;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+}
+
+
+/* Mobile - 576px */
+
+@media (max-width: 576px) {
+
+    .navbar {
+        height: auto;
+        min-height: 60px;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .brand-name h1 {
+        font-size: 24px;
+    }
+
+    .nav-item {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-item a {
+        font-size: 13px;
+    }
+
+    .nav-item button {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .hero-content {
+        min-height: 350px;
+        padding: 30px 20px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero-buttons button {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
+
+
+/* Small Mobile - 375px */
+
+@media (max-width: 375px) {
+
+    .brand-name h1 {
+        font-size: 21px;
+    }
+
+    .nav-item {
+        gap: 10px;
+    }
+
+    .nav-item a {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        padding: 25px 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 27px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .hero-buttons button {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
