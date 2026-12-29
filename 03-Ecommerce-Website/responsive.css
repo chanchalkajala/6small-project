@@ -1,0 +1,272 @@
+
+/* ================================= */
+/* Tablet Responsive */
+/* ================================= */
+
+@media screen and (max-width: 1023px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-search {
+        width: 320px;
+    }
+
+    .nav-search i {
+        padding: 11px 20px;
+    }
+
+
+    /* Main Section */
+
+    .categories-left {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        align-items: start;
+    }
+
+
+    /* Categories */
+
+    .left-item {
+        grid-column: 1 / -1;
+        width: 100%;
+        padding: 15px;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .left-item h3 {
+        width: 100%;
+    }
+
+    .item-1 {
+        width: auto;
+    }
+
+
+    /* Product Cards */
+
+    .right-img {
+        width: 100%;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+        gap: 12px;
+    }
+
+
+    /* Product Images */
+
+    .product-img {
+        width: 100%;
+        height: 180px;
+    }
+
+
+    /* Product Details */
+
+    .product-details {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .product-details h2 {
+        font-size: 18px;
+    }
+
+    .price {
+        font-size: 20px;
+    }
+
+}
+
+
+/* ================================= */
+/* Mobile Responsive */
+/* ================================= */
+
+@media screen and (max-width: 767px) {
+
+    /* Navbar */
+
+    .navbar {
+        width: 100%;
+        height: auto;
+        padding: 12px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        row-gap: 12px;
+    }
+
+    .nav-item {
+        order: 1;
+    }
+
+    .add-cart {
+        order: 2;
+    }
+
+    .nav-search {
+        order: 3;
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .nav-search i {
+        padding: 11px 18px;
+    }
+
+
+    /* Main Section */
+
+    .categories-left {
+        width: 100%;
+        min-height: auto;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+
+    /* Categories */
+
+    .left-item {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-height: auto;
+
+        padding: 12px;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .left-item h3 {
+        width: 100%;
+    }
+
+    .item-1 {
+        width: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+
+    /* Product Cards */
+
+    .right-img {
+        width: 100%;
+        min-width: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        padding: 10px;
+        gap: 10px;
+    }
+
+
+    /* Product Images */
+
+    .product-img {
+        width: 100%;
+        height: 140px;
+    }
+
+    .product-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+
+    /* Product Details */
+
+    .product-details {
+        width: 100%;
+        padding: 5px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .product-details h2 {
+        font-size: 15px;
+    }
+
+    .rating {
+        font-size: 12px;
+    }
+
+    .price {
+        font-size: 17px;
+    }
+
+    button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* ================================= */
+/* Small Mobile Responsive */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .left-shopelogo {
+        font-size: 19px;
+    }
+
+    .left-shopelogo i {
+        font-size: 21px;
+    }
+
+    .add-cart {
+        font-size: 22px;
+    }
+
+    .left-item {
+        padding: 10px;
+    }
+
+    .product-img {
+        height: 120px;
+    }
+
+    .product-details h2 {
+        font-size: 14px;
+    }
+
+    .price {
+        font-size: 16px;
+    }
+
+    button {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+}
