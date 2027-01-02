@@ -1,0 +1,293 @@
+/* ================================= */
+/* Large Laptop (1200px) */
+/* ================================= */
+
+@media screen and (max-width: 1200px) {
+
+    .hero {
+        padding: 40px 50px;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .skills-container,
+    .projects-container {
+        gap: 20px;
+    }
+}
+
+
+/* ================================= */
+/* Laptop / Small Desktop (1023px) */
+/* ================================= */
+
+@media screen and (max-width: 1023px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 40px 35px;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .about {
+        padding: 60px 35px;
+    }
+
+    .skills,
+    .projects,
+    .contact {
+        padding: 60px 35px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ================================= */
+/* Tablet (767px) */
+/* ================================= */
+
+@media screen and (max-width: 767px) {
+
+    .navbar {
+        height: auto;
+        min-height: 70px;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .theme-btn {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+    }
+
+    .hero {
+        min-height: auto;
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 25px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h3 {
+        font-size: 21px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-bottom {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about,
+    .skills,
+    .projects,
+    .contact {
+        padding: 50px 25px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-content {
+        width: 100%;
+    }
+}
+
+
+/* ================================= */
+/* Mobile (480px) */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .theme-btn {
+        top: 13px;
+        right: 12px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content h3 {
+        font-size: 18px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .hero-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .follow-btn {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .about,
+    .skills,
+    .projects,
+    .contact {
+        padding: 40px 18px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card,
+    .project-card {
+        width: 100%;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ================================= */
+/* Small Mobile (360px) */
+/* ================================= */
+
+@media screen and (max-width: 360px) {
+
+    .nav-links {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .hero-image img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .hero,
+    .about,
+    .skills,
+    .projects,
+    .contact {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
